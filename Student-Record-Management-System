@@ -1,0 +1,31 @@
+students = []
+def add_student():
+    roll = input("Enter Roll Number: ")
+    name = input("Enter Name: ")
+    marks = input("Enter Marks: ")
+    student = [roll, name, marks]
+    students.append(student)    
+    print("Student added successfully!\n")
+def view_students():
+    if len(students) == 0:
+        print("No student records found.\n")
+    else:
+        print("Student Records:")
+        for s in students:
+            print("Roll:", s[0], "Name:", s[1], "Marks:", s[2])
+        print()
+while True:
+    print("Student Record Management System")
+    print("1. Add Student")
+    print("2. View Students")
+    print("3. Exit")    
+    choice = input("Enter your choice: ")   
+    if choice == "1":
+        add_student()
+    elif choice == "2":
+        view_students()
+    elif choice == "3":
+        print("Program Ended")
+        break
+    else:
+        print("Invalid Choice. Try again.\n")
